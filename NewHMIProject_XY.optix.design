@@ -1,12 +1,13 @@
 Project:
  Name: NewHMIProject_XY_Design
  ProjectNamespaceIndex: 4
+ DisplayName: ''
  Description: ''
  Company: ''
  Copyright: ''
  FormatVersion: 1
- ProductVersion: 1.2
- CoreVersion: 2.0
+ ProductVersion: 1.8
+ CoreVersion: 5.0
  Dependencies:
   2:
    Uri: NewHMIProject_XY
@@ -14,5 +15,16 @@ Project:
   3:
    Uri: 'urn:FTOptix:CoreBase'
    Module: FTOptix.CoreBase
-   Version: 2.1
+   Version: 6.1
+ Statistics:
+  TotalNodeCount: 0
+  Objects: 0
+  ObjectTypes: 0
+  Variables: 0
+  VariableTypes: 0
+  DataTypes: 0
+  Methods: 0
+  References: 0
+  ReferenceTypes: 0
+  Files: 0
  Nodes: []

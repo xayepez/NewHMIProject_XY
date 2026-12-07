@@ -4,8 +4,6 @@ Children:
 - Name: Humidity
   Type: BaseDataVariableType
   DataType: Int32
-  Value: 0
 - Name: Temperature
   Type: BaseDataVariableType
   DataType: Float
-  Value: 0.0
