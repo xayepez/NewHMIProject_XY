@@ -283,12 +283,12 @@ Children:
       Type: BaseVariableType
       DataType: Size
       ModellingRule: Optional
-      Value: 230.0
+      Value: -30.0
     - Name: LeftMargin
       Type: BaseVariableType
       DataType: Size
       ModellingRule: Optional
-      Value: 250.0
+      Value: -10.0
     - Name: RightMargin
       Type: BaseVariableType
       DataType: Size
@@ -309,12 +309,12 @@ Children:
       Type: BaseVariableType
       DataType: Size
       ModellingRule: Optional
-      Value: 134.0
+      Value: 150.0
     - Name: TopMargin
       Type: BaseVariableType
       DataType: Size
       ModellingRule: Optional
-      Value: 120.0
+      Value: 230.0
     - Name: FontSize
       Type: BaseDataVariableType
       DataType: Size
