@@ -258,6 +258,7 @@ Children:
     - Name: Active
       Type: BaseDataVariableType
       DataType: Boolean
+      Value: true
     - Name: Width
       Type: BaseVariableType
       DataType: Size
@@ -278,5 +279,15 @@ Children:
       DataType: VerticalAlignment
       ModellingRule: Optional
       Value: 2
+    - Name: TopMargin
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: -330.0
+    - Name: LeftMargin
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 290.0
 - File: Screens/Screens.yaml
 - File: Keyboards/Keyboards.yaml
