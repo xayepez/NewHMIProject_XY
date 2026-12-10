@@ -31,10 +31,10 @@ Project:
    Module: FTOptix.Retentivity
    Version: 2.0
  Statistics:
-  TotalNodeCount: 140
-  Objects: 74
+  TotalNodeCount: 149
+  Objects: 75
   ObjectTypes: 1
-  Variables: 65
+  Variables: 73
   VariableTypes: 0
   DataTypes: 0
   Methods: 0
