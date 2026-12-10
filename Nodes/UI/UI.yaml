@@ -283,12 +283,12 @@ Children:
       Type: BaseVariableType
       DataType: Size
       ModellingRule: Optional
-      Value: -230.0
+      Value: -330.0
     - Name: LeftMargin
       Type: BaseVariableType
       DataType: Size
       ModellingRule: Optional
-      Value: -70.0
+      Value: -330.0
     - Name: RightMargin
       Type: BaseVariableType
       DataType: Size
@@ -318,12 +318,12 @@ Children:
       Type: BaseVariableType
       DataType: Size
       ModellingRule: Optional
-      Value: 140.0
+      Value: 330.0
     - Name: TopMargin
       Type: BaseVariableType
       DataType: Size
       ModellingRule: Optional
-      Value: 130.0
+      Value: 10.0
     - Name: Color
       Type: BaseDataVariableType
       DataType: Color
@@ -341,12 +341,12 @@ Children:
       Type: BaseVariableType
       DataType: Size
       ModellingRule: Optional
-      Value: 127.0
+      Value: 157.0
     - Name: TopMargin
       Type: BaseVariableType
       DataType: Size
       ModellingRule: Optional
-      Value: 205.0
+      Value: 75.0
     - Name: Height
       Type: BaseVariableType
       DataType: Size
